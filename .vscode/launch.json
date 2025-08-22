@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SaveHistory}",
+            "name": "Debug SaveHistory",
+            "program": "${workspaceFolder:SaveHistory}/.build/debug/SaveHistory",
+            "preLaunchTask": "swift: Build Debug SaveHistory"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SaveHistory}",
+            "name": "Release SaveHistory",
+            "program": "${workspaceFolder:SaveHistory}/.build/release/SaveHistory",
+            "preLaunchTask": "swift: Build Release SaveHistory"
+        }
+    ]
+}
