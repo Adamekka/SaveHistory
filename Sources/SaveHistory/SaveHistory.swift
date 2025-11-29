@@ -5,8 +5,6 @@
 //
 
 import ArgumentParser
-import Clibgit2
-import Dispatch
 import Foundation
 import SwiftGit2
 
